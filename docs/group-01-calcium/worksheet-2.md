@@ -67,11 +67,10 @@ Not every object needs to become a class. Choose only the objects that are impor
 
 | No. | Class | What does it represent? |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 | Person | The generic individual in the system. |
+| 2 | Student Dormer | A student residing in the dorm who can submit a leave pass form to be accepted or declined. |
+| 3 | Dorm Manager | The dorm’s staff responsible for accessing, processing, and confirming the student’s leave pass. |
+| 4 | Leave Pass | A digitalized form to track and permit or decline a student dormer’s temporary leave request. |
 
 ---
 
