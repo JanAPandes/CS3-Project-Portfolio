@@ -48,9 +48,9 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 |Dormer |files |Leave pass |
+| 2 |Dorm Manager |approves/declines |Leave pass |
+| 3 |Dorm Manager |monitors/manages |Dormer |
 | 4 | | | |
 | 5 | | | |
 | 6 | | | |
