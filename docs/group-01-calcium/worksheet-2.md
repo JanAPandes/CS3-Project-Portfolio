@@ -140,10 +140,10 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
+| 1 | Person | Inheritance | Dormer |The Dormer inherits the Persons attributes |
+| 2 | Person | Inheritance | DormManager | The DormManager inherits the Persons attributes |
+| 3 | Dormer | Association | LeavePass | The Dormer can be associated with the LeavePass, which stores the details of the Dormer |
+| 4 | DormManager | Association | LeavePass | The DormManager interacts with the LeavePass by approving or declining the request |
 | 5 | | | | |
 | 6 | | | | |
 
