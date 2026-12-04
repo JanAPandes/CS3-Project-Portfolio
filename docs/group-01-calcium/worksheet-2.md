@@ -15,9 +15,9 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 |Dormer|Represents the student user who interacts with the digital form to input personal data such as the name, section and purpose of leave. |
-| 2 |Dorm Manager |Represents the administrative personnel responsible for evaluating, approving, or denying student leave pass requests.  |
-| 3 | Leave Pass | Represents the digital record or form containing information such as full name, grade level, date of leave, purpose, and destination. |
+| 1 |dormer|Represents the student user who interacts with the digital form to input personal data such as the name, section and purpose of leave. |
+| 2 |dorm_manager |Represents the administrative personnel responsible for evaluating, approving, or denying student leave pass requests.  |
+| 3 | leave_pass | Represents the digital record or form containing information such as date and time of leave, date and time of file, purpose, and destination. |
 
 ### Object Evaluation
 
@@ -41,14 +41,9 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 |Dormer |files |Leave pass |
-| 2 |Dorm Manager |approves/declines |Leave pass |
-| 3 |Dorm Manager |monitors/manages |Dormer |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
+| 1 |dormer |files |leave_pass |
+| 2 |dorm_manager |approves/declines |leave_pass |
+| 3 |dormer |views |leave_pass |
 
 ---
 
@@ -61,9 +56,9 @@ Not every object needs to become a class. Choose only the objects that are impor
 | No. | Class | What does it represent? |
 |:---:|---|---|
 | 1 | Person | The generic individual in the system. |
-| 2 | Student Dormer | A student residing in the dorm who can submit a leave pass form to be accepted or declined. |
-| 3 | Dorm Manager | The dorm’s staff responsible for accessing, processing, and confirming the student’s leave pass. |
-| 4 | Leave Pass | A digitalized form to track and permit or decline a student dormer’s temporary leave request. |
+| 2 | Dormer | A student residing in the dorm who can submit a leave pass form to be accepted or declined. |
+| 3 | DormManager | The dorm’s staff responsible for accessing, processing, and reviewing the student’s leave pass. |
+| 4 | LeavePass | A digitalized form to track and permit or decline a student dormer’s temporary leave request. |
 
 ---
 
@@ -119,7 +114,7 @@ Stores the dormer's student information and connects the dormer to their Leave P
 |---|---|
 | get_details() | Returns or displays the dormer's name, gender, age, section, year level, and student ID. |
 | set_details() | Sets or updates the dormer's name, gender, age, section, year level, and student ID. |
-| file(lp_num, purp_of_leave, destination, date_of_departure, time_of_departure, time_of_file, date_of_file) | Stores the dormer's input of all necessary information for the leave pass before transferring to the LeavePass class and submits for approval. |
+| file(lp_num, purp_of_leave, destination, date_of_departure, time_of_departure, time_of_file, date_of_file) | Stores the dormer's input of all necessary information for the leave pass and submits for reviewing and approval. |
 
 ---
 ### Class No. 3
@@ -144,8 +139,7 @@ Accepts or Declines the leave pass of the dormer.
 |---|---|
 | get_details() | Returns or displays the dorm manager's name, gender, age, and personnel ID. |
 | set_details() | Sets or updates the person's name, gender, age, and personnel ID. |
-| select() | Allows the dorm manager to select a specific leave pass. |
-| review() | Allows the dorm manager to approve or reject a specific leave pass. |
+| review(lp_num, status) | Allows the dorm manager to select a specific leave pass, and approve or reject it. |
 
 ---
 ### Class No. 4
@@ -165,7 +159,8 @@ Stores the details of a dormer's leave pass request.
 | date_of_departure | The date the dormer intends to leave. |
 | time_of_departure | The time the dormer intends to leave. |
 | time_of_file | The time the leave pass request was filed. |
-| date_of_file | The date the leave pass request was filed (must be a day before the intended date of departure). |
+| date_of_file | The date the leave pass request was filed (must be at least a day before the intended date of departure). |
+| status | The status of the leave pass to be filled out by the dorm manager, initially "Pending" and can be changed to "Approved" or "Rejected." |
 
 #### Methods
 
@@ -174,6 +169,7 @@ Stores the details of a dormer's leave pass request.
 | get_details() | Returns or displays the leave pass' details. |
 | set_details() | Sets or updates the leave pass' details. |
 | display_status() | Publicly shows the leave pass of the dormer and the status. |
+| update_status(status) | Update the current status of a leave pass if changed. |
 
 ---
 
