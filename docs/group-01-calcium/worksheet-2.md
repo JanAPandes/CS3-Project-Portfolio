@@ -113,16 +113,70 @@ Stores the dormer's student information and connects the dormer to their Leave P
 
 | Attribute | Description |
 |---|---|
-| section | The current section of the Dormer |
-| year_level | The current year level of the Dormer |
-| student_id | The student id of the Dormer |
+| name | The name of the person (Inherited). |
+| gender | The gender of the person (Inherited). |
+| age | The age of the person (Inherited). |
+| section | The current section of the dormer. |
+| year_level | The current year level of the dormer. |
+| student_id | The student ID of the dormer. |
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| submit() | |
+| get_details() | Returns or displays the dormer's name, gender, age, section, year level, and student ID. |
+| set_details() | Sets or updates the dormer's name, gender, age, section, year level, and student ID. |
 | | |
+| | |
+
+---
+### Class No. 3
+
+**Class Name:** DormManager
+
+**Purpose:**  
+Accepts or Declines the leave pass of the dormer.
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| name | The name of the person (Inherited). |
+| gender | The gender of the person (Inherited). |
+| age | The age of the person (Inherited). |
+| personnel_id | The ID of the dorm manager. |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| get_details() | Returns or displays the dorm manager's name, gender, age, and personnel ID. |
+| set_details() | Sets or updates the person's name, gender, age, and personnel ID. |
+
+---
+### Class No. 4
+
+**Class Name:** LeavePass
+
+**Purpose:**  
+Stores the details of a dormer's leave pass request. 
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| lp_num | The identification number of the leave pass request. |
+| purp_of_leave | The reason or purpose for needing to leave the dorms. |
+| destination | The location where the dormer intends to go. |
+| date_of_departure | The date the dormer intends to leave. |
+| time_of_departure | The time the dormer intends to leave. |
+| time_of_file | The time the leave pass request was filed. |
+| date_of_file | The date the leave pass request was filed (must be a day before the intended date of departure). |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
 | | |
 | | |
 
