@@ -18,13 +18,6 @@ If you were going to create a program for this process, what things would the pr
 | 1 |Dormer|Represents the student user who interacts with the digital form to input personal data such as the name, section and purpose of leave. |
 | 2 |Dorm Manager |Represents the administrative personnel responsible for evaluating, approving, or denying student leave pass requests.  |
 | 3 | Leave Pass | Represents the digital record or form containing information such as full name, grade level, date of leave, purpose, and destination. |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
 
 ### Object Evaluation
 
@@ -126,8 +119,7 @@ Stores the dormer's student information and connects the dormer to their Leave P
 |---|---|
 | get_details() | Returns or displays the dormer's name, gender, age, section, year level, and student ID. |
 | set_details() | Sets or updates the dormer's name, gender, age, section, year level, and student ID. |
-| | |
-| | |
+| file(lp_num, purp_of_leave, destination, date_of_departure, time_of_departure, time_of_file, date_of_file) | Stores the dormer's input of all necessary information for the leave pass before transferring to the LeavePass class and submits for approval. |
 
 ---
 ### Class No. 3
@@ -152,6 +144,8 @@ Accepts or Declines the leave pass of the dormer.
 |---|---|
 | get_details() | Returns or displays the dorm manager's name, gender, age, and personnel ID. |
 | set_details() | Sets or updates the person's name, gender, age, and personnel ID. |
+| select() | Allows the dorm manager to select a specific leave pass. |
+| review() | Allows the dorm manager to approve or reject a specific leave pass. |
 
 ---
 ### Class No. 4
@@ -177,8 +171,9 @@ Stores the details of a dormer's leave pass request.
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
+| get_details() | Returns or displays the leave pass' details. |
+| set_details() | Sets or updates the leave pass' details. |
+| display_status() | Publicly shows the leave pass of the dormer and the status. |
 
 ---
 
@@ -198,8 +193,6 @@ Determine how your identified classes are related to one another.
 | 2 | Person | Inheritance | DormManager | The DormManager inherits the Persons attributes |
 | 3 | Dormer | Association | LeavePass | The Dormer can be associated with the LeavePass, which stores the details of the Dormer |
 | 4 | DormManager | Association | LeavePass | The DormManager interacts with the LeavePass by approving or declining the request |
-| 5 | | | | |
-| 6 | | | | |
 
 ### Relationship Types
 
