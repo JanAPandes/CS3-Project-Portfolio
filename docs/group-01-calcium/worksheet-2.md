@@ -17,7 +17,7 @@ If you were going to create a program for this process, what things would the pr
 |:---:|---|---|
 | 1 |dormer|Represents the student user who interacts with the digital form to input personal data such as the name, section and purpose of leave. |
 | 2 |dorm_manager |Represents the administrative personnel responsible for evaluating, approving, or denying student leave pass requests.  |
-| 3 | leave_pass | Represents the digital record or form containing information such as date and time of leave, date and time of file, purpose, and destination. |
+| 3 | leave_pass | Represents the digital record containing information such as date and time of leave, date and time of file, purpose, and destination. |
 
 ### Object Evaluation
 
@@ -58,7 +58,7 @@ Not every object needs to become a class. Choose only the objects that are impor
 | 1 | Person | The generic individual in the system. |
 | 2 | Dormer | A student residing in the dorm who can submit a leave pass form to be accepted or declined. |
 | 3 | DormManager | The dorm’s staff responsible for accessing, processing, and reviewing the student’s leave pass. |
-| 4 | LeavePass | A digitalized form to track and permit or decline a student dormer’s temporary leave request. |
+| 4 | LeavePass | A digitalized record to track a student dormer’s temporary leave request. |
 
 ---
 
